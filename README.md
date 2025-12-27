@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**manavredhu/manavredhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ I'm **Manav**
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm focused on learning, building, and improving my skills in software development and problem solving.
+Currently working on strengthening my foundations in **Data Structures, Algorithms, and Web Development**.
+
+🛠️ Tech Stack
+
+`C++` `Python` `Java` `HTML` `CSS` `Git` `GitHub` `VS Code` 
+
+📫 Reach Me
+
+📧 [manavredhu689@gmail.com]
+💼 linkedin.com/in/manavredhu
+
+
+> **"Learning today. Building tomorrow."**
+
+
