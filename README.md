@@ -1,37 +1,39 @@
+<h1 align="center">Hi, I'm Manav Redhu 👋</h1>
+<p align="center">Aspiring Data Analyst · Open Source Contributor</p>
+<p align="center"><a href="https://github.com/manavredhu?tab=repositories">Projects</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3Amanavredhu">Open-source work</a> · <a href="https://www.linkedin.com/in/manav-redhu-354308320/">LinkedIn</a></p>
 
-<p align="center"><img src="./hero.gif" width="100%" alt="Manav Redhu — Data Analytics and Open Source"></p>
+## About me
 
-<p><img src="./about.gif" width="100%" alt="Recent work and achievements"></p>
+I'm a computer science student interested in data analytics, scientific computing and open-source software. I enjoy investigating problems, working with numerical data and improving software through focused fixes and tests.
 
-<p><img src="./stack.gif" width="100%" alt="Technical skills"></p>
+## Open-source contributions
 
-<p><img src="./stats.svg" width="100%" alt="Pull request statistics"></p>
+| Project | Focus | Contributions |
+| --- | --- | --- |
+| [Mesa](https://github.com/mesa/mesa) | Scientific computing, simulation and visualization | [Pull requests](https://github.com/mesa/mesa/pulls?q=is%3Apr+author%3Amanavredhu) |
+| [HoloViz Panel](https://github.com/holoviz/panel) | Interactive data applications and visualization | [Pull requests](https://github.com/holoviz/panel/pulls?q=is%3Apr+author%3Amanavredhu) |
+| [Movement](https://github.com/neuroinformatics-unit/movement) | Scientific data processing and regression testing | [Pull requests](https://github.com/neuroinformatics-unit/movement/pulls?q=is%3Apr+author%3Amanavredhu) |
 
-<p><img src="./activity.svg" width="100%" alt="Pull request activity"></p>
+**Selected work:** [Mesa visualization callbacks](https://github.com/mesa/mesa/pull/4944) · [NumPy seed serialization](https://github.com/mesa/mesa/pull/4769) · [Panel NestedSelect](https://github.com/holoviz/panel/pull/9336)
 
-<p><img src="./contributions.svg" width="100%" alt="Open-source contributions"></p>
+## Technical skills
 
-<sub><b>Mesa — merged:</b> <a href="https://github.com/mesa/mesa/pull/4948">#4948 Conway progress</a> · <a href="https://github.com/mesa/mesa/pull/4944">#4944 callback docs</a> · <a href="https://github.com/mesa/mesa/pull/4857">#4857 Altair outlines</a> · <a href="https://github.com/mesa/mesa/pull/4769">#4769 seed serialization</a></sub>
+**Programming:** Python, C++, Java  
+**Scientific computing:** NumPy, xarray, Matplotlib  
+**Development and testing:** Git, GitHub, pytest, Ruff  
+**Currently learning:** SQL, pandas and data engineering
 
-<sub><b>Movement — submitted:</b> <a href="https://github.com/neuroinformatics-unit/movement/pull/1251">#1251 pairwise distances</a> · <a href="https://github.com/neuroinformatics-unit/movement/pull/1257">#1257 path metrics</a> (draft)</sub>
+## Selected projects
 
-<sub><b>HoloViz Panel — merged:</b> <a href="https://github.com/holoviz/panel/pull/9336">#9336 NestedSelect</a> · <a href="https://github.com/holoviz/panel/releases/tag/v1.12.0">v1.12.0 release</a></sub>
+- [Wildfire Tracker](https://github.com/manavredhu/Wildfire-Tracker-) — Wildfire monitoring prototype.
+- [AgroTech](https://github.com/manavredhu/Agro-Tech-SIH-Prototype-) — Smart farming prototype.
 
-<sub><b>Certificate:</b> <a href="https://training.linuxfoundation.org/training/inclusive-open-source-community-orientation-lfc102/">Linux Foundation — LFC102</a> · Completed December 2026</sub>
+## Certifications
 
-<p><img src="./projects-heading.svg" width="100%" alt="Selected projects"></p>
+**The Linux Foundation** — [Inclusive Open Source Community Orientation (LFC102)](https://training.linuxfoundation.org/training/inclusive-open-source-community-orientation-lfc102/), December 2026.
 
-<p align="center">
-<a href="https://github.com/manavredhu/Wildfire-Tracker-"><img src="./wildfire-tracker.svg" width="48%" alt="Wildfire Tracker"></a>
-<a href="https://github.com/manavredhu/Agro-Tech-SIH-Prototype-"><img src="./agrotech.svg" width="48%" alt="AgroTech"></a>
-<a href="https://github.com/manavredhu/PaymentGatewayApplication"><img src="./payment.svg" width="48%" alt="Payment Gateway"></a>
-<a href="https://github.com/manavredhu/JARVIS-Web-Prototype-Voice-chatbot"><img src="./voice.svg" width="48%" alt="Voice Assistant"></a>
-</p>
+## Current focus
 
-<p align="center">
-<a href="https://github.com/manavredhu">GitHub</a> &nbsp;·&nbsp;
-<a href="https://github.com/pulls?q=is%3Apr+author%3Amanavredhu">Pull requests</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/manav-redhu-354308320/">LinkedIn</a>
-</p>
-
-<p><img src="./footer.gif" width="100%" alt="Open source · Learning · Building"></p>
+- Meaningful open-source contributions
+- Data analytics and scientific Python
+- Software testing and code quality
