@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-label="Python, NumPy, pytest, Git, GitHub and VS Code">
+<rect width="1200" height="212" rx="12" fill="#110e14" stroke="#59313d"/>
+<g transform="translate(16 15)">
+<rect width="380" height="86" rx="10" fill="#17151c" stroke="#59303e"/>
+<rect x="14" y="14" width="58" height="58" rx="9" fill="#231a24" stroke="#ff6b75" stroke-opacity=".55"/>
+<text x="43" y="51" font-family="monospace" text-anchor="middle" font-size="19" font-weight="bold" fill="#ff6b75">PY</text>
+<text x="88" y="36" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" fill="#f2e8ec">Python</text>
+<text x="88" y="60" font-family="'DejaVu Sans',sans-serif" font-size="13" fill="#b7a3af">scientific programming</text>
+</g><g transform="translate(406 15)">
+<rect width="380" height="86" rx="10" fill="#17151c" stroke="#59303e"/>
+<rect x="14" y="14" width="58" height="58" rx="9" fill="#231a24" stroke="#ff9b93" stroke-opacity=".55"/>
+<text x="43" y="51" font-family="monospace" text-anchor="middle" font-size="19" font-weight="bold" fill="#ff9b93">NP</text>
+<text x="88" y="36" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" fill="#f2e8ec">NumPy</text>
+<text x="88" y="60" font-family="'DejaVu Sans',sans-serif" font-size="13" fill="#b7a3af">numerical computing</text>
+</g><g transform="translate(796 15)">
+<rect width="380" height="86" rx="10" fill="#17151c" stroke="#59303e"/>
+<rect x="14" y="14" width="58" height="58" rx="9" fill="#231a24" stroke="#7cd4cd" stroke-opacity=".55"/>
+<text x="43" y="51" font-family="monospace" text-anchor="middle" font-size="19" font-weight="bold" fill="#7cd4cd">PT</text>
+<text x="88" y="36" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" fill="#f2e8ec">pytest</text>
+<text x="88" y="60" font-family="'DejaVu Sans',sans-serif" font-size="13" fill="#b7a3af">automated testing</text>
+</g><g transform="translate(16 111)">
+<rect width="380" height="86" rx="10" fill="#17151c" stroke="#59303e"/>
+<rect x="14" y="14" width="58" height="58" rx="9" fill="#231a24" stroke="#ff6b75" stroke-opacity=".55"/>
+<text x="43" y="51" font-family="monospace" text-anchor="middle" font-size="19" font-weight="bold" fill="#ff6b75">GT</text>
+<text x="88" y="36" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" fill="#f2e8ec">Git</text>
+<text x="88" y="60" font-family="'DejaVu Sans',sans-serif" font-size="13" fill="#b7a3af">version control</text>
+</g><g transform="translate(406 111)">
+<rect width="380" height="86" rx="10" fill="#17151c" stroke="#59303e"/>
+<rect x="14" y="14" width="58" height="58" rx="9" fill="#231a24" stroke="#cbb0fb" stroke-opacity=".55"/>
+<text x="43" y="51" font-family="monospace" text-anchor="middle" font-size="19" font-weight="bold" fill="#cbb0fb">GH</text>
+<text x="88" y="36" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" fill="#f2e8ec">GitHub</text>
+<text x="88" y="60" font-family="'DejaVu Sans',sans-serif" font-size="13" fill="#b7a3af">collaboration</text>
+</g><g transform="translate(796 111)">
+<rect width="380" height="86" rx="10" fill="#17151c" stroke="#59303e"/>
+<rect x="14" y="14" width="58" height="58" rx="9" fill="#231a24" stroke="#8fc9f7" stroke-opacity=".55"/>
+<text x="43" y="51" font-family="monospace" text-anchor="middle" font-size="19" font-weight="bold" fill="#8fc9f7">VS</text>
+<text x="88" y="36" font-family="'DejaVu Sans',sans-serif" font-size="21" font-weight="bold" fill="#f2e8ec">VS Code</text>
+<text x="88" y="60" font-family="'DejaVu Sans',sans-serif" font-size="13" fill="#b7a3af">development tools</text>
+</g></svg>
