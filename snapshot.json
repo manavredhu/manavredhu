@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-24",
+  "prs": [
+    {
+      "url": "https://github.com/neuroinformatics-unit/movement/pull/1259",
+      "created_at": "2026-12-22T10:56:25Z",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "url": "https://github.com/neuroinformatics-unit/movement/pull/1257",
+      "created_at": "2026-12-22T07:56:37Z",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4948",
+      "created_at": "2026-12-21T12:05:14Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4944",
+      "created_at": "2026-12-21T10:53:42Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4857",
+      "created_at": "2026-12-18T12:09:28Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4769",
+      "created_at": "2026-12-17T11:12:58Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/holoviz/panel/pull/9354",
+      "created_at": "2026-12-17T05:16:05Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/neuroinformatics-unit/movement/pull/1251",
+      "created_at": "2026-12-16T15:27:40Z",
+      "state": "open",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4727",
+      "created_at": "2026-12-16T14:55:49Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/holoviz/panel/pull/9336",
+      "created_at": "2026-12-16T11:53:07Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/neuroinformatics-unit/movement/pull/1250",
+      "created_at": "2026-12-16T08:55:59Z",
+      "state": "open",
+      "draft": true
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4670",
+      "created_at": "2026-12-14T19:46:39Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/holoviz/panel/pull/9320",
+      "created_at": "2026-12-14T16:22:28Z",
+      "state": "open",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4631",
+      "created_at": "2026-12-14T11:06:56Z",
+      "state": "closed",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/mesa/mesa/pull/4617",
+      "created_at": "2026-12-14T08:16:40Z",
+      "state": "closed",
+      "draft": false
+    }
+  ]
+}
