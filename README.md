@@ -6,34 +6,43 @@
 
 I'm a computer science student interested in data analytics, scientific computing and open-source software. I enjoy investigating problems, working with numerical data and improving software through focused fixes and tests.
 
-## Open-source contributions
+## Selected Projects
 
-| Project | Focus | Contributions |
-| --- | --- | --- |
-| [Mesa](https://github.com/mesa/mesa) | Scientific computing, simulation and visualization | [Pull requests](https://github.com/mesa/mesa/pulls?q=is%3Apr+author%3Amanavredhu) |
-| [HoloViz Panel](https://github.com/holoviz/panel) | Interactive data applications and visualization | [Pull requests](https://github.com/holoviz/panel/pulls?q=is%3Apr+author%3Amanavredhu) |
-| [Movement](https://github.com/neuroinformatics-unit/movement) | Scientific data processing and regression testing | [Pull requests](https://github.com/neuroinformatics-unit/movement/pulls?q=is%3Apr+author%3Amanavredhu) |
+### [ParticleLens](https://github.com/manavredhu/ParticleLens)
 
-**Selected work:** [Mesa visualization callbacks](https://github.com/mesa/mesa/pull/4944) · [NumPy seed serialization](https://github.com/mesa/mesa/pull/4769) · [Panel NestedSelect](https://github.com/holoviz/panel/pull/9336)
+Scientific data integrity analysis of 100,000 CERN CMS dimuon events.
 
-## Technical skills
+`Python` · `DuckDB` · `NumPy`
 
-**Programming:** Python, C++, Java  
-**Scientific computing:** NumPy, xarray, Matplotlib  
-**Development and testing:** Git, GitHub, pytest, Ruff  
-**Currently learning:** SQL, pandas and data engineering
+[Live Demo](https://particlelens.onrender.com/)
 
-## Selected projects
+### [InfraPulse 2.0](https://github.com/manavredhu/infrapulse-2.0)
 
-- [Wildfire Tracker](https://github.com/manavredhu/Wildfire-Tracker-) — Wildfire monitoring prototype.
-- [AgroTech](https://github.com/manavredhu/Agro-Tech-SIH-Prototype-) — Smart farming prototype.
+Reproducible observability analytics and anomaly detection
+benchmarking using simulated telemetry.
 
-## Certifications
+`Python` · `SQL` · `Polars` · `Scikit-learn`
 
-**The Linux Foundation** — [Inclusive Open Source Community Orientation (LFC102)](https://training.linuxfoundation.org/training/inclusive-open-source-community-orientation-lfc102/), December 2026.
+[Visualization Studio](https://github.com/manavredhu/infrapulse-4d-ui) · [Live Demo](https://manavredhu.github.io/infrapulse-4d-ui/)
 
-## Current focus
+## Open Source
 
-- Meaningful open-source contributions
-- Data analytics and scientific Python
-- Software testing and code quality
+| Project | Focus |
+|---|---|
+| [Mesa](https://github.com/mesa/mesa) | Numerical computing and simulation |
+| [HoloViz Panel](https://github.com/holoviz/panel) | Interactive visualization |
+| [Movement](https://github.com/neuroinformatics-unit/movement) | Scientific data processing |
+
+[Merged Contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Amanavredhu) · [All Pull Requests](https://github.com/pulls?q=is%3Apr+author%3Amanavredhu)
+
+## Technical Stack
+
+**Languages:** Python, SQL, TypeScript
+
+**Computing:** NumPy, SciPy, DuckDB, Polars, Xarray
+
+**Engineering:** Git, Pytest, GitHub Actions
+
+## Certification
+
+Linux Foundation — [LFC102](https://training.linuxfoundation.org/training/inclusive-open-source-community-orientation-lfc102/)
